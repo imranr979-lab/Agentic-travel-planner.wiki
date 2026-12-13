@@ -7,4 +7,6 @@
 - [API Reference](API-Reference)
 - [Evaluation](Evaluation)
 - [Deployment on Render](Deployment-on-Render)
+- [Observability](Observability)
+- [Infrastructure as Code](Infrastructure-as-Code)
 - [Troubleshooting](Troubleshooting)
