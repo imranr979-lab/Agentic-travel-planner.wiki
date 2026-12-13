@@ -4,9 +4,11 @@ A production-style **supervisor-driven multi-agent travel planner**. A superviso
 
 ![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-travel-planner/main/Architecture/Travel_Planner_Architecture_with_Evaluation.png)
 
-Platform infrastructure architecture
+**Platform architecture** (CI/CD, Render and AWS runtime, observability):
 
-![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-travel-planner/main/Architecture/platform.png)
+![Platform architecture](Architecture/platform.png)
+
+Sources: [`Architecture/platform.mmd`](Architecture/platform.mmd) and [`Architecture/request_flow.mmd`](Architecture/request_flow.mmd).
 
 ## What it does
 | Capability | How |
