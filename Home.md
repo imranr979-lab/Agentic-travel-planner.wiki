@@ -4,6 +4,8 @@ A production-style **supervisor-driven multi-agent travel planner**. A superviso
 
 ![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-travel-planner/main/Architecture/Travel_Planner_Architecture_with_Evaluation.png)
 
+![Architecture](https://raw.githubusercontent.com/imranr979-lab/Agentic-travel-planner/main/Architecture/platform.png)
+
 ## What it does
 | Capability | How |
 |---|---|
